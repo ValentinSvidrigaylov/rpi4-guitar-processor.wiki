@@ -5,7 +5,10 @@
 
 ![image](https://github.com/ValentinSvidrigaylov/rpi4-guitar-processor/assets/73439701/6610e8a2-3bb5-4cf9-99fd-0ab062d6cb59)
 
-If you already have a MIDI controller or don't want to make one, just skip this step. For this controller, you need a Raspberry Pi Pico H/WH (or without header pin if you know what you are doing), 6 foot switches (without lock, or you should change the code a bit), 19 potentiometers, 2 MCP3008's, 1 full-sized foot switch (you will probably have to remodel this part), and 2 diodes. The code file is located [here](https://github.com/ValentinSvidrigaylov/rpi4-guitar-processor/blob/main/code.py). A bit of explanation:
+If you already have a MIDI controller or don't want to make one, just skip this step. For this controller, you need a Raspberry Pi Pico H/WH (or without header pin if you know what you are doing), 6 foot switches (without lock, or you should change the code a bit), 19 potentiometers, 2 MCP3008's, 1 full-sized foot switch (you will probably have to remodel this part), and 2 diodes. The code file is located [here](https://github.com/ValentinSvidrigaylov/rpi4-guitar-processor/blob/main/code.py).
+
+A bit of explanation:
+
 There are three types of input devices:
 1. Buttons
 2. Foot switches (for foot switches with locks)
@@ -16,7 +19,10 @@ To make this controller, you also need a 3D printer or maybe a wood cutter to ma
 
 <hr/>
 
-Если у вас уже есть MIDI контроллер или вы не хотите делать такой, просто пропустите этот шаг. Для этого контроллера вам понадобиться Raspberry Pi Pico H/WH (или без шлейфа пинов если вы знаете, что вы делаете), 6 ножных переключателей (без фиксации, или вам нужно немного изменить код), 19 потенциометров, 2 MCP3008, 1 полноразмерный ножной переключатель (вам скорее всего придётся перемоделировать эту деталь), и 2 диода. Файл кода расположен [здесь](https://github.com/ValentinSvidrigaylov/rpi4-guitar-processor/blob/main/code.py). Немного объяснения:
+Если у вас уже есть MIDI контроллер или вы не хотите делать такой, просто пропустите этот шаг. Для этого контроллера вам понадобиться Raspberry Pi Pico H/WH (или без шлейфа пинов если вы знаете, что вы делаете), 6 ножных переключателей (без фиксации, или вам нужно немного изменить код), 19 потенциометров, 2 MCP3008, 1 полноразмерный ножной переключатель (вам скорее всего придётся перемоделировать эту деталь), и 2 диода. Файл кода расположен [здесь](https://github.com/ValentinSvidrigaylov/rpi4-guitar-processor/blob/main/code.py).
+
+Немного объяснения:
+
 Есть 3 типа входных устройств:
 1. Кнопки
 2. Ножные переключатели (для ножных переключателей с фиксацией)
