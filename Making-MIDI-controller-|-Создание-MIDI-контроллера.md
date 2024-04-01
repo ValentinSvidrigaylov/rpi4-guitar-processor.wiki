@@ -12,7 +12,7 @@ There are three types of input devices:
 3. Knobs (potentiometers)
 
 To add or remove an input, you need to add or remove a pin and a cc midi number to a corresponding array.
-To make this controller, you also need a 3D printer or maybe a wood cutter to make a casing (1). Perhaps the first thing you want to do is assemble it on a breadboard for testing purposes. The schematic is shown above (2). All casing files are located [here](https://github.com/ValentinSvidrigaylov/rpi4-guitar-processor/tree/main/stl/controller). For assembly, you need 4 M3x8 and 12 M3x12 screws (basically any screws between M3x6 and M3x14).
+To make this controller, you also need a 3D printer or maybe a wood cutter to make a casing (1). Perhaps the first thing you want to do is assemble it on a breadboard for testing purposes. The schematic is shown above (2). All casing files are located [here](https://github.com/ValentinSvidrigaylov/rpi4-guitar-processor/tree/main/stl/controller), for expression pedal I've used models from [here](https://www.instructables.com/DIY-Wah-Pedal/) and remodeled main case. For assembly, you need 4 M3x8 and 12 M3x12 screws (basically any screws between M3x6 and M3x14).
 
 <hr/>
 
@@ -23,4 +23,4 @@ To make this controller, you also need a 3D printer or maybe a wood cutter to ma
 3. Потенциометры
 
 Чтобы добавить или убрать вход, вам нужно добавить или убрать пин и cc midi число в/из соответсвующего массива.
-Чтобы создать этот контроллер, вам также нужен 3D принтер или, возможно, резак по дереву чтобы сделать кейс (1). Вероятно, первая вещь, которую вы хотите сделать — это сбор контроллера на бредборде для тестирования. Схематик показан выше (2). Все файлы кейса расположены [здесь](https://github.com/ValentinSvidrigaylov/rpi4-guitar-processor/tree/main/stl/controller). Для сборки вам понадобиться 4 M3x8 и 12 M3x12 винтов (вообще любых винтов между M3x6 и M3x14).
+Чтобы создать этот контроллер, вам также нужен 3D принтер или, возможно, резак по дереву чтобы сделать кейс (1). Вероятно, первая вещь, которую вы хотите сделать — это сбор контроллера на бредборде для тестирования. Схематик показан выше (2). Все файлы кейса расположены [здесь](https://github.com/ValentinSvidrigaylov/rpi4-guitar-processor/tree/main/stl/controller), для педали экспрессии я использовал модели [отсюда](https://www.instructables.com/DIY-Wah-Pedal/) и перемоделировал основной кейс. Для сборки вам понадобиться 4 M3x8 и 12 M3x12 винтов (вообще любых винтов между M3x6 и M3x14).
