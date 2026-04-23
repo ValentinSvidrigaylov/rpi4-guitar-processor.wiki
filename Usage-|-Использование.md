@@ -11,7 +11,7 @@ Four buttons on the screen plate are used for these functions (left to right, to
 3. Previous pedalboard (bank)
 4. Next pedalboard (bank)
 
-Also, you probably want to print [a case for processor](https://github.com/ValentinSvidrigaylov/rpi4-guitar-processor/tree/main/stl/processor) (1). This case is designed for the Arturia Minifuse 2, so you probably want to remodel it.
+Also, you probably want to print [a case for processor](https://github.com/ValentinSvidrigaylov/rpi4-guitar-processor/tree/main/stl/processor) (1). This case is designed for the Arturia Minifuse 2, so you probably need to remodel it.
 
 <hr/>
 
@@ -21,4 +21,4 @@ Also, you probably want to print [a case for processor](https://github.com/Valen
 3. Предыдущий педалборд (банк)
 4. Следующий педалборд (банк)
 
-Также вы скорее всего можете захотеть распечатать [кейс для процессора](https://github.com/ValentinSvidrigaylov/rpi4-guitar-processor/tree/main/stl/processor) (1). Этот кейс был сделан для Arturia Minifuse 2, так что вы, вероятно, захотите его перемоделировать.
+Также вы скорее всего можете захотеть распечатать [кейс для процессора](https://github.com/ValentinSvidrigaylov/rpi4-guitar-processor/tree/main/stl/processor) (1). Этот кейс был сделан для Arturia Minifuse 2, так что вам, вероятно, нужно его перемоделировать.
