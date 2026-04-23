@@ -3,7 +3,7 @@
 ![DSC_0011](https://github.com/ValentinSvidrigaylov/rpi4-guitar-processor/assets/73439701/9ff18ba1-a89d-426b-8162-3e5a2f820a60)
 2. Schematic | Схематик
 
-![image](https://github.com/ValentinSvidrigaylov/rpi4-guitar-processor/assets/73439701/6610e8a2-3bb5-4cf9-99fd-0ab062d6cb59)
+![image](https://github.com/user-attachments/assets/648f2a53-214a-4a52-8fc5-9b975ea3d3a2)
 
 If you already have a MIDI controller or don't want to make one, just skip this step. For this controller, you need a Raspberry Pi Pico H/WH (or without header pin if you know what you are doing), 6 foot switches (without lock, or you should change the code a bit), 19 potentiometers, 2 MCP3008's, 1 full-sized foot switch (you will probably have to remodel this part), and 2 diodes. The code file is located [here](https://github.com/ValentinSvidrigaylov/rpi4-guitar-processor/blob/main/code.py).
 
